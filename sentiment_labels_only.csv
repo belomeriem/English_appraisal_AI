@@ -1,0 +1,493 @@
+﻿set,sentence,vader_label,textblob_label
+AI,"At first, I thought success would feel like arrival.",Positive,Positive
+AI,Like one day I would wake up and finally feel safe.,Positive,Positive
+AI,But survival doesn’t always recognize safety when it shows up.,Negative,Neutral
+AI,Sometimes it keeps sounding the alarm long after the fire is gone.,Negative,Negative
+AI,That became my normal.,Neutral,Positive
+AI,Always preparing for the next thing.,Neutral,Neutral
+AI,Always trying to stay ahead of loss.,Negative,Neutral
+AI,Even joy started to feel scheduled.,Positive,Positive
+AI,I learned how to smile before I learned how to rest.,Positive,Positive
+AI,I learned how to perform before I learned how to process.,Neutral,Neutral
+AI,"And when people praised me for being strong, I wore that strength like armor.",Positive,Positive
+AI,But armor gets heavy.,Neutral,Negative
+AI,Especially when you never take it off.,Neutral,Neutral
+AI,I think a lot of us confuse functioning with healing.,Negative,Neutral
+AI,Just because you can carry something doesn’t mean it isn’t crushing you.,Positive,Neutral
+AI,And just because everybody claps for your resilience doesn’t mean your nervous system feels peace.,Positive,Negative
+AI,"For years, I thought exhaustion was the price of gratitude.",Positive,Neutral
+AI,I thought slowing down meant I was becoming ungrateful for the opportunities I had.,Negative,Positive
+AI,So I kept going.,Neutral,Neutral
+AI,Movie after movie.,Neutral,Neutral
+AI,Show after show.,Neutral,Neutral
+AI,Interview after interview.,Neutral,Neutral
+AI,Always polished.,Neutral,Neutral
+AI,Always ready.,Positive,Positive
+AI,Always available.,Neutral,Positive
+AI,I became fluent in performance.,Neutral,Neutral
+AI,"Not just on stage, but emotionally.",Neutral,Neutral
+AI,I knew how to make people comfortable.,Positive,Positive
+AI,I knew how to turn pain into a punchline.,Negative,Neutral
+AI,I knew how to keep the room light even when I felt heavy.,Neutral,Positive
+AI,"And honestly, that skill opened doors for me.",Positive,Positive
+AI,People love someone who can carry pressure quietly.,Positive,Positive
+AI,"But eventually, your body starts telling the truth your mouth avoids.",Positive,Neutral
+AI,Mine did.,Neutral,Neutral
+AI,I started feeling disconnected from moments that should have mattered.,Positive,Neutral
+AI,Big accomplishments passed by too quickly.,Neutral,Positive
+AI,I would finish huge projects and feel nothing.,Positive,Positive
+AI,No celebration.,Negative,Neutral
+AI,No release.,Negative,Neutral
+AI,Just the next task.,Neutral,Neutral
+AI,That’s the thing about survival mode.,Neutral,Neutral
+AI,"It teaches you how to continue, not necessarily how to arrive.",Neutral,Neutral
+AI,And I know I’m not alone in that.,Positive,Neutral
+AI,Some of us grew up believing love had to be earned through usefulness.,Positive,Positive
+AI,Some of us became caretakers before we became adults.,Neutral,Neutral
+AI,Some of us learned to anticipate everybody else’s needs before understanding our own.,Neutral,Positive
+AI,"And when that happens long enough, rest can start to feel irresponsible.",Negative,Neutral
+AI,Peace can feel unfamiliar.,Positive,Neutral
+AI,Stillness can feel dangerous.,Negative,Negative
+AI,That realization changed me.,Neutral,Neutral
+AI,Because I started asking myself a different question.,Neutral,Neutral
+AI,"Not, ""How much more can I handle?""",Neutral,Positive
+AI,"But, ""Why do I believe I always have to?""",Neutral,Neutral
+AI,That question cracked something open in me.,Neutral,Neutral
+AI,It forced me to look at the systems I inherited.,Negative,Negative
+AI,The emotional habits.,Positive,Neutral
+AI,The fear.,Negative,Neutral
+AI,The urgency.,Neutral,Neutral
+AI,The guilt.,Negative,Neutral
+AI,The belief that my worth lived inside my productivity.,Positive,Positive
+AI,"And once I saw it clearly, I couldn’t unsee it.",Positive,Positive
+AI,I realized I had spent years trying to prove I deserved the life I already built.,Neutral,Negative
+AI,I was surviving opportunities I was actually meant to enjoy.,Positive,Positive
+AI,That hit me hard.,Negative,Negative
+AI,Because what’s the point of building a dream you never allow yourself to live inside of?,Positive,Positive
+AI,What’s the point of freedom if your body still feels trapped?,Positive,Negative
+AI,So I started practicing something new.,Neutral,Positive
+AI,Presence.,Neutral,Neutral
+AI,Not perfection.,Negative,Neutral
+AI,Not optimization.,Negative,Neutral
+AI,Presence.,Neutral,Neutral
+AI,I started letting moments happen without turning them into milestones.,Neutral,Neutral
+AI,I started sitting with myself without trying to improve myself.,Negative,Neutral
+AI,"And let me tell you, that is harder than any audition I’ve ever done.",Neutral,Negative
+AI,"Because when you stop distracting yourself with achievement, you finally hear what’s been waiting underneath the noise.",Negative,Neutral
+AI,Sometimes it’s grief.,Negative,Negative
+AI,Sometimes it’s fear.,Negative,Neutral
+AI,Sometimes it’s exhaustion that’s been asking for attention for years.,Negative,Neutral
+AI,"But underneath all of that, there’s also clarity.",Positive,Neutral
+AI,There’s softness.,Neutral,Neutral
+AI,There’s the version of you that existed before survival became your identity.,Neutral,Neutral
+AI,I started reconnecting with that person.,Neutral,Neutral
+AI,Not Keke Palmer the brand.,Neutral,Neutral
+AI,Not Keke Palmer the performer.,Neutral,Neutral
+AI,Lauren.,Neutral,Neutral
+AI,The little girl who liked to laugh.,Positive,Positive
+AI,The little girl who dreamed loudly.,Neutral,Neutral
+AI,The little girl who deserved safety even before she achieved anything.,Positive,Negative
+AI,That’s who I’m learning to protect now.,Positive,Neutral
+AI,"And honestly, motherhood deepened that lesson for me.",Positive,Positive
+AI,Because children don’t care about your résumé.,Negative,Neutral
+AI,They care if you’re present.,Positive,Neutral
+AI,They care if you’re listening.,Positive,Neutral
+AI,They care if your nervous system feels safe enough for them to rest beside you.,Positive,Positive
+AI,My son reminded me that peace is something you practice.,Positive,Neutral
+AI,Not something you purchase.,Neutral,Neutral
+AI,Not something you postpone until after success.,Positive,Positive
+AI,And definitely not something you earn by overworking yourself into exhaustion.,Positive,Neutral
+AI,I still love ambition.,Positive,Positive
+AI,I still love creating.,Positive,Positive
+AI,"Guo Jing grows up amongst the Mongols, yet remains loyal to his Han heritage.",Positive,Positive
+AI,"Meanwhile, Jurchen royalty raise Yang Kang as a scheming prince, setting the stage for the brothers’ tragic conflict.",Negative,Negative
+AI,Jin’s novel follows the naive but kind-hearted Guo Jing and his clever lover Huang Rong.,Positive,Negative
+AI,"Although Guo Jing lacks natural talent, his persistence and integrity make him a uniquely compelling hero.",Positive,Positive
+AI,"Huang Rong, by contrast, is quick-witted, resourceful, and often several steps ahead of those around her.",Neutral,Positive
+AI,"Together, they embark on a journey that spans both history and legend.",Neutral,Neutral
+AI,"Their travels take them to the bustling Song capital of Hangzhou, the harsh Mongol steppes, and the fabled market city of Samarkand.",Negative,Positive
+AI,"Along the way, they encounter eccentric martial arts masters, ambitious warlords, and rival heroes.",Positive,Positive
+AI,They also become entangled in some of the most significant political events of their era.,Positive,Positive
+AI,"As they traverse the jianghu, they uncover secrets, solve mysteries, and forge lasting friendships.",Positive,Neutral
+AI,Each challenge strengthens not only their martial abilities but also their moral convictions.,Positive,Neutral
+AI,The novel showcases more than eighty unique martial arts techniques and schools.,Positive,Positive
+AI,"Some are grounded in realistic combat traditions, while others border on the supernatural.",Negative,Positive
+AI,Yet these skills are never merely displays of power.,Neutral,Positive
+AI,"Instead, they often serve as reflections of a character’s values, discipline, and personal growth.",Positive,Neutral
+AI,"Through its blend of action, romance, history, and philosophy, the novel transformed what many considered a simple adventure genre.",Positive,Positive
+AI,"Jin Yong used wuxia to explore questions of loyalty, identity, justice, and cultural belonging.",Positive,Positive
+AI,"Even when his books were banned in mainland China, readers continued to seek them out across the Chinese-speaking world.",Negative,Neutral
+AI,"Today, his stories have inspired countless adaptations in film, television, comics, and video games.",Positive,Neutral
+AI,"More than half a century after its publication, Legend of the Condor Heroes remains a gateway into the rich world of wuxia and a testament to the enduring power of storytelling.",Positive,Positive
+AI,"By weaving legendary heroes into real historical events, Jin Yong created a story that continues to captivate readers across cultures and generations.",Positive,Positive
+AI,They wanted water and security to continue with their pastoralist way of life because it was part of their culture and identity.,Positive,Neutral
+AI,This realization shifted how I understood the entire project.,Neutral,Neutral
+AI,We had entered Turkana thinking about resources.,Neutral,Neutral
+AI,We left thinking about relationships.,Neutral,Neutral
+AI,We had assumed the central question was economic.,Neutral,Positive
+AI,"But for the community, the central question was existential.",Neutral,Neutral
+AI,How do we continue to live as ourselves in a rapidly changing world?,Neutral,Positive
+AI,That question stayed with me.,Neutral,Neutral
+AI,Because it was not unique to Turkana.,Neutral,Negative
+AI,It is a question many communities are facing today.,Neutral,Positive
+AI,We often talk about development as if it is neutral.,Neutral,Neutral
+AI,But development always comes with values attached.,Positive,Neutral
+AI,It decides what is preserved and what is replaced.,Neutral,Neutral
+AI,It decides whose knowledge matters.,Neutral,Neutral
+AI,It decides which futures are possible.,Neutral,Neutral
+AI,"In Turkana, we began to see a different logic at work.",Neutral,Neutral
+AI,A logic based on sharing rather than accumulation.,Positive,Neutral
+AI,A logic based on continuity rather than disruption.,Negative,Neutral
+AI,This logic shaped how people managed land and water.,Neutral,Neutral
+AI,It shaped how they organized movement across the landscape.,Neutral,Neutral
+AI,It shaped how conflicts were resolved.,Negative,Neutral
+AI,It shaped how knowledge was passed on.,Neutral,Neutral
+AI,We started to realize that we were not just observing a culture.,Neutral,Neutral
+AI,We were being invited into a different way of thinking.,Neutral,Neutral
+AI,"One evening, we sat with a group of herders under a wide night sky.",Neutral,Negative
+AI,The stars felt closer than they do in cities.,Neutral,Neutral
+AI,There was no artificial light.,Negative,Positive
+AI,Only fire and conversation.,Negative,Neutral
+AI,People spoke slowly and with intention.,Neutral,Negative
+AI,Every story seemed to carry weight.,Neutral,Neutral
+AI,Every pause felt meaningful.,Positive,Positive
+AI,"In that silence, I began to understand something important.",Positive,Positive
+AI,Listening is not passive.,Negative,Neutral
+AI,It is an active form of respect.,Positive,Negative
+AI,And respect is the foundation of any collaboration.,Positive,Neutral
+AI,"When we returned to our work, we tried to carry that lesson with us.",Neutral,Neutral
+AI,We stopped rushing to interpret everything immediately.,Negative,Neutral
+AI,We allowed meaning to emerge over time.,Neutral,Neutral
+AI,We began to see collaboration as something fragile and valuable.,Positive,Neutral
+AI,It could not be forced.,Positive,Negative
+AI,It had to be cultivated.,Neutral,Neutral
+AI,We worked with artists from different regions and disciplines.,Neutral,Neutral
+AI,Each brought their own perspective and language.,Neutral,Positive
+AI,"At first, communication was difficult.",Negative,Negative
+AI,We did not always understand each other.,Neutral,Negative
+AI,"But gradually, something shifted.",Neutral,Neutral
+AI,We found shared rhythms.,Positive,Neutral
+AI,We found shared questions.,Positive,Neutral
+AI,We found shared curiosity.,Positive,Neutral
+AI,The project became less about control.,Neutral,Negative
+AI,And more about discovery.,Neutral,Positive
+AI,We realized that creativity grows in spaces of uncertainty.,Positive,Neutral
+AI,Where no single voice dominates.,Negative,Neutral
+AI,Where multiple truths can coexist.,Positive,Neutral
+AI,This approach changed the outcome of our work.,Neutral,Neutral
+AI,"But more importantly, it changed how we saw ourselves.",Positive,Positive
+AI,We were no longer separate from the story.,Negative,Neutral
+AI,We were part of it.,Neutral,Neutral
+AI,That realization stayed with me long after the project ended.,Neutral,Negative
+AI,I began to reflect on the idea of belonging.,Neutral,Neutral
+AI,What does it mean to belong to a place?,Neutral,Negative
+AI,What does it mean to belong to a community?,Neutral,Negative
+AI,And what does it mean to belong to each other?,Neutral,Negative
+AI,believe art is an ancient language that we use to communicate with each other into the future.,Neutral,Negative
+AI,"A year ago, I took a magnificent journey with a friend.",Positive,Positive
+AI,We went to see some prehistoric art.,Neutral,Neutral
+AI,We went deep into the desert of Niger to look for art that had been created tens of thousands of years ago.,Positive,Neutral
+AI,"The journey was filled with long conversations, Tuareg music, our whimsical shadow dances, and lots of laughter.",Positive,Neutral
+AI,"As we drove deep into the Sahara, we found delicate drawings scratched into the gray rock faces.",Positive,Negative
+AI,"The art had been made at a time when the Sahel was filled with people and their cattle, full of lakes and forests and home to hippos and giraffes.",Neutral,Positive
+AI,"We saw engravings of characters made with intricate detailed patterns, a sign that whoever had carved them knew one day they would be seen and admired.",Positive,Positive
+AI,"These ancient voices from the past spoke of the wealth and the bounty that existed, showing the importance of making, recording, and representing ourselves.",Positive,Negative
+AI,Art is that ancient language that we've been using for longer than written text.,Neutral,Neutral
+AI,We've left messages for each other using art.,Neutral,Negative
+AI,"These are messages that travel across the expanse of time and culture, reminding us where we come from.",Neutral,Neutral
+AI,"As long as I can remember, I've been making art, and I've always made art about women.",Neutral,Negative
+AI,I've created figures with female bodies that sometimes look like pregnant creatures or wounded and then repaired women.,Positive,Positive
+AI,I’ve made hybrid humans and even fierce feminine machines.,Neutral,Neutral
+AI,"These are messages that travel across time, carrying traces of who we were and what we valued.",Positive,Neutral
+AI,"As long as I can remember, I’ve been making art, and I’ve always made art about women.",Neutral,Negative
+AI,I’ve created figures with female bodies that sometimes look like pregnant creatures or wounded and then repaired women.,Positive,Positive
+AI,I’ve made hybrid humans and even fierce feminine machines.,Neutral,Neutral
+AI,"In these forms, I explore how culture writes itself onto the female body.",Neutral,Neutral
+AI,"The body becomes a surface of meaning, desire, fear, and imagination.",Negative,Neutral
+AI,Growing up in Nairobi in the 1970s shaped how I understood these ideas.,Positive,Neutral
+AI,"Kenya appeared independent and modern, full of optimism after colonial rule.",Positive,Positive
+AI,"But beneath that surface, colonial trauma still lingered.",Negative,Neutral
+AI,And political instability made everyday life uncertain.,Negative,Negative
+AI,"When I was ten, there was an attempted coup in the country.",Neutral,Neutral
+AI,"After it failed, the government became increasingly authoritarian.",Negative,Negative
+AI,Freedom of expression began to shrink.,Positive,Neutral
+AI,People started to disappear.,Negative,Neutral
+AI,"Journalists, teachers, artists, and even relatives were taken.",Neutral,Neutral
+AI,Silence became a form of survival.,Neutral,Neutral
+AI,"In that environment, imagination became my escape.",Positive,Neutral
+AI,I turned inward and began to create worlds where I could still speak.,Positive,Neutral
+AI,Art became a language of freedom when real speech was dangerous.,Positive,Negative
+AI,"Later, I moved to New York.",Neutral,Positive
+AI,"The city was overwhelming, fast, and fragmented.",Neutral,Positive
+AI,It was nothing like the landscapes I had known.,Negative,Neutral
+AI,But I carried my inner language with me.,Neutral,Neutral
+AI,I began collecting discarded objects from the streets.,Negative,Neutral
+AI,"Old magazines, photographs, and letters became my materials.",Neutral,Positive
+AI,I cut them apart and recombined them into new forms.,Negative,Positive
+AI,"Through this process, I began to reconstruct a sense of self.",Neutral,Neutral
+AI,Collage became a way of healing fragmentation.,Neutral,Neutral
+AI,I created figures that were broken and whole at the same time.,Negative,Negative
+AI,They reflected the complexity of displacement and identity.,Neutral,Neutral
+AI,"Over time, I began to understand collage as memory in motion.",Neutral,Neutral
+AI,A way of holding together what history tries to separate.,Neutral,Negative
+AI,"Eventually, I felt the need to transform these materials physically.",Neutral,Neutral
+AI,I shredded years of collected paper into pulp.,Neutral,Neutral
+AI,"From it, I created a dense sculptural medium.",Positive,Neutral
+AI,My first large sculpture emerged from this process.,Neutral,Positive
+AI,It was a reclining woman with open arms.,Neutral,Neutral
+AI,"Her gaze was directed forward, toward possibility.",Neutral,Neutral
+AI,I called her “She’s Got the Whole World in Her.”,Neutral,Positive
+AI,Returning to my childhood home also influenced my work deeply.,Neutral,Neutral
+AI,"I began collecting natural materials like stones, shells, and branches.",Positive,Positive
+AI,Each object carried memory and place.,Neutral,Neutral
+AI,I embedded them into sculptural forms as archives of experience.,Neutral,Neutral
+AI,I began to think of the body as a living museum.,Neutral,Neutral
+AI,"A place where history, land, and identity converge.",Neutral,Neutral
+AI,My sculptures became portraits of African women’s resilience and strength.,Positive,Neutral
+AI,"And through them, I continue to speak in the ancient language of art, connecting past, present, and future.",Neutral,Negative
+Human,"What’s up, everybody?",Neutral,Neutral
+Human,I'm Keke Palmer.,Neutral,Neutral
+Human,Maybe my viral meme where I was “Sorry to that man.”,Negative,Negative
+Human,I've been working in front of the camera for over 20 years now.,Neutral,Neutral
+Human,"Not as a survivor soliloquy, but to expose a pattern, because survival can be so effective, you don't realize when it's no longer serving you.",Positive,Positive
+Human,The liquor store is often where I picked up my lunches before school -- Flamin’ Hot Cheetos and a pop -- a meal the teachers over at my Catholic school often criticized.,Negative,Positive
+Human,My mother was a substitute teacher for disabled children.,Neutral,Negative
+Human,My father worked in the factory at a polyurethane company.,Neutral,Neutral
+Human,"He had Carhartt before it was fashionable, OK?",Neutral,Positive
+Human,But they fell in love doing speech interp and theater -- things circumstance slowly made no space for.,Positive,Positive
+Human,"Growing up in a place where access is limited, hamming it up became my pastime.",Negative,Negative
+Human,A dream passed down.,Positive,Negative
+Human,"See, only a child could fit through the gatekeeper’s gates -- especially a child like me that was so eager to please.",Positive,Positive
+Human,So we did it.,Neutral,Neutral
+Human,We moved to LA for my career.,Neutral,Neutral
+Human,We drove four days and three nights from Illinois to California.,Neutral,Neutral
+Human,"And right away, it seemed to be the right decision.",Neutral,Positive
+Human,Each opportunity gave way to a world we never knew was possible.,Positive,Neutral
+Human,"It got to the point where my career became the center of our orbit, and not because we chased success, but because it bought us freedom.",Positive,Positive
+Human,That's when performing stopped being something I did for fun and something we relied on.,Positive,Positive
+Human,So I adapted.,Neutral,Neutral
+Human,"Not all at once, but over the years.",Neutral,Neutral
+Human,"And as the pressure got greater, stage became my home.",Positive,Positive
+Human,"I could be “True Jackson, VP,” “Working at a grown-up job never really knew I could work this hard.”",Positive,Neutral
+Human,I was allowed to be frustrated -- although often disguised as humor.,Negative,Negative
+Human,"As the years flew by, I didn’t just perform on stage -- I started performing off it, too.",Neutral,Neutral
+Human,"That character is Keke Palmer -- approachable, capable, funny -- a small container my full range could exist inside of without overwhelming anyone.",Positive,Positive
+Human,And it worked.,Neutral,Neutral
+Human,"By every external measure, I made the system work for me.",Neutral,Neutral
+Human,We have a lot of fun.,Positive,Positive
+Human,And not the kind where you just fall asleep -- the kind where you keep running and running and yelling and screaming.,Negative,Positive
+Human,"So I pulled over, took him out of his seat and held him real tight.",Neutral,Negative
+Human,"I kept saying, ""It's OK to rest, you can rest.",Positive,Positive
+Human,I’ve got you.”,Neutral,Neutral
+Human,"After one last slap to my face, he fell asleep.",Positive,Neutral
+Human,"When we got home, I still had work to do, but I had one hour free.",Positive,Positive
+Human,"So I laid down, closed my eyes, and before I knew it, the hour was gone.",Neutral,Negative
+Human,"Not because she didn’t love me, but because survival taught her to value propulsion.",Positive,Positive
+Human,Moving forward mattered more than being healed.,Neutral,Positive
+Human,I was trying to be reliable.,Neutral,Neutral
+Human,"I carried the load, not because I had to, but because I couldn’t un-know what was at stake.",Neutral,Neutral
+Human,I just didn't know when it was complete.,Neutral,Positive
+Human,I was Keke Palmer.,Neutral,Neutral
+Human,"I was reflexively disembodied, constantly juggling everything thrown at me.",Neutral,Neutral
+Human,"You don’t even let it restart for updates, so you never know just how much better it could be.",Positive,Positive
+Human,You need a break.,Neutral,Neutral
+Human,It's important we check the systems we're still running on.,Positive,Positive
+Human,Some of the functions that saved you may be keeping you from the very you you were always trying to save.,Positive,Positive
+Human,Learning how to live instead of just surviving became my way of returning some of that visibility.,Positive,Positive
+Human,"I went to Bali this past year and finally spent some one-on-one time with that little girl who left Robbins, Illinois all those years ago.",Neutral,Negative
+Human,So please allow me to reintroduce myself.,Positive,Neutral
+Human,"My name is Lauren Keyana Palmer, and I’m the CEO of the Keke Palmer Company -- a company I created out of nothing with my mother, my father and my three siblings.",Positive,Neutral
+Human,"I'm just a girl that wanted herself and her family out of poverty, and once we was out, I forgot to let myself free.",Neutral,Positive
+Human,"Yet I'm here today, grateful to say my parents showed me how to survive.",Positive,Neutral
+Human,"In the late 1950s, Hong Kong citizens flocked to newsstands to pick up the latest edition of the Commercial Daily.",Neutral,Neutral
+Human,But not all readers were looking for timely news.,Neutral,Neutral
+Human,"Many were following a story set hundreds of years in the past—a tale of adventure and war, romance and intrigue, brotherhood and betrayal.",Negative,Positive
+Human,"To face these challenges, wuxia heroes must learn superhuman feats of martial arts from ancient scrolls and reclusive immortal masters.",Positive,Neutral
+Human,Legend of the Condor Heroes blends this martial arts action with pivotal Chinese history.,Positive,Positive
+Human,The children’s names—Guo Jing and Yang Kang—were engraved on a pair of daggers.,Neutral,Neutral
+Human,"Guo Jing grows up amongst the Mongols, yet remains loyal to his Han heritage.",Positive,Positive
+Human,Jin’s novel follows the naive but kind-hearted Guo Jing and his clever lover Huang Rong.,Positive,Negative
+Human,"To master a technique that will allow him to perform two attacks at once, Guo Jing must first learn to simultaneously draw a circle with one hand and a square with the other.",Positive,Positive
+Human,This kind of deceptively difficult tutelage torments wuxia students and readers alike.,Negative,Neutral
+Human,"Jin Yong was the pen name of Louis Cha, a journalist and founder of Ming Pao Daily News.",Neutral,Neutral
+Human,"In the 1960s and 70s, wuxia was banned for its feudal associations.",Negative,Neutral
+Human,"Even though Jin’s books were banned in China, his work still found Chinese readers around the globe, and bootleg versions even made their way to the mainland.",Negative,Negative
+Human,"Today, Jin Yong’s works have been adapted into film, television, and video games.",Neutral,Neutral
+Human,"Where I come from, we greet people: ""How are you?""",Positive,Neutral
+Human,"""How are the children?""",Neutral,Neutral
+Human,"""How are the cattle?""",Neutral,Neutral
+Human,"""Is it raining?""",Neutral,Neutral
+Human,Do you have moose?,Neutral,Neutral
+Human,Meese?,Neutral,Neutral
+Human,Mooses?,Neutral,Neutral
+Human,OK.,Neutral,Positive
+Human,"Turkana is in the northernmost part of Kenya, and the people there have been marginalized for so long that they don't identify as Kenyans.",Neutral,Negative
+Human,"But now, with the discovery of oil, Kenya was laying claim to Turkana.",Neutral,Neutral
+Human,My grandfather would still tell stories of wandering up and down the Rift Valley with their animals that seemed so far removed from the life we lived now.,Neutral,Neutral
+Human,"And I would reply, ""No, no, no, those are the guys who live in National Geographic.""",Neutral,Positive
+Human,"Turkana is organized in units called Ere, which have rights to particular grazing points and watering lands.",Neutral,Positive
+Human,This is more like custodianship than ownership.,Positive,Positive
+Human,"So instead of putting all the resources into our documentary, which could be made by literally three people, we decided to create something bigger that could involve many more artists.",Positive,Positive
+Human,We went to the oil fields in the south and danced with an Edong’a group in Nakukulas.,Neutral,Neutral
+Human,We were assured that the crocodiles stayed on their side and the people stayed on theirs.,Positive,Neutral
+Human,"If ten of you were swimming, there was only a ten percent chance you'd be eaten by a crocodile.",Positive,Neutral
+Human,It suddenly made so much sense to me why we greet the way we do.,Positive,Positive
+Human,How are you?,Neutral,Neutral
+Human,Those had been the essential elements of our lives for generations.,Neutral,Neutral
+Human,"Without rain, the cattle would not survive.",Neutral,Neutral
+Human,"Without descendants, who would tell our stories when we were gone?",Neutral,Neutral
+Human,I felt a deep connection with my grandfather.,Neutral,Neutral
+Human,"It was called ""The Flyest Wedding in Africa.""",Neutral,Neutral
+Human,We imagined what wedding clothes would look like if they were inspired by what we had seen rather than by white dresses and tuxedos.,Positive,Neutral
+Human,"It was called ""Floating, Flying.""",Neutral,Neutral
+Human,What we learned is that collaboration helps us align with higher values.,Positive,Positive
+Human,True connectedness and participation in something greater than ourselves contribute immensely to happiness and self-worth.,Positive,Positive
+Human,They also reaffirm our humanity.,Neutral,Neutral
+Human,This was our third photo series.,Neutral,Neutral
+Human,"It was called ""Oil + Milk.""",Neutral,Neutral
+Human,This was our first venture into music.,Neutral,Positive
+Human,You can see Elizabeth and Eddie Gray there.,Neutral,Neutral
+Human,"We created it during the pandemic, so we were not expecting much.",Positive,Positive
+Human,"We answered, ""All of us.""",Neutral,Neutral
+Human,"So we built our own platform, the Nomadic Arts Festival.",Positive,Positive
+Human,"We created it to continue this work, share it with more artists, and bring together ancient and contemporary art forms.",Positive,Positive
+Human,We will close today with two songs created for the inaugural edition of the festival.,Positive,Neutral
+Human,Thank you.,Positive,Neutral
+Human,We went deep into the desert of Niger to look for art that had been created tens of thousands of years ago.,Positive,Neutral
+Human,"The journey was filled with long conversations, Tuareg music, our whimsical shadow dances, and lots of laughter.",Positive,Neutral
+Human,We've left messages for each other using art.,Neutral,Negative
+Human,I've created figures with female bodies that sometimes look like pregnant creatures or wounded and then repaired women.,Positive,Positive
+Human,I’ve made hybrid humans and even fierce feminine machines.,Neutral,Neutral
+Human,"All of this is to show how the female body is a powerful site onto which culture expresses its feelings of worthiness, desire or distaste, divinity or decrepitude, belonging or loss.",Positive,Positive
+Human,"The images I make, like the ones I saw carved on those ancient desert rocks, are essentially representations of the presence of the female in all of us.",Positive,Neutral
+Human,"I immediately felt far removed from my country, but my mind remained clear and determined.",Positive,Positive
+Human,I carried inside me the language of my ancestral home.,Neutral,Neutral
+Human,The cacophony of the big new city was disorienting at first.,Neutral,Positive
+Human,"I collected discarded objects, old pictures, and even letters.",Negative,Positive
+Human,"It was my way of creating order and grace, a way to remember where I had come from.",Positive,Neutral
+Human,It was a process of mending and healing in order to triumph.,Positive,Neutral
+Human,I purged and shredded the excess paper and materials I had collected for years.,Neutral,Neutral
+Human,"She was a figure who could see a new beginning on its way, titled “She’s Got the Whole World in Her.”",Neutral,Positive
+Human,"As I visited and returned from my childhood home, I brought back rocks, branches, pots, and beads.",Neutral,Neutral
+Human,"Each shell, bone, and feather I found was used in my work.",Neutral,Neutral
+Human,I archived my memories and experiences with family and friends through them.,Positive,Neutral
+Human,Our bodies once carried all of our art.,Neutral,Neutral
+Human,Our bodies are our oldest museums.,Neutral,Neutral
+Human,They are shaped like the coral reef and the Great Rift Valley.,Positive,Positive
+Human,"I gave them large, elaborate feet so they could stand steady and strong.",Positive,Positive
+Human,"As I reconnected with my home, I began creating supernatural characters in bronze.",Positive,Positive
+Human,"It used to be that if you wanted to get a computer to do something new, you would have to program it.",Neutral,Positive
+Human,"Now, programming, for those of you here that haven't done it yourself, requires laying out in excruciating detail every single step that you want the computer to do in order to achieve your goal.",Negative,Negative
+Human,"Now, if you want to do something that you don't know how to do yourself, then this is going to be a great challenge.",Positive,Positive
+Human,"In 1956, he wanted to get this computer to be able to beat him at checkers.",Neutral,Positive
+Human,"And indeed it worked, and in fact, by 1962, this computer had beaten the Connecticut state champion.",Positive,Neutral
+Human,"I was the president of Kaggle, a community of over 200,000 machine learning practitioners.",Neutral,Neutral
+Human,"So from this vantage point, I was able to find out a lot about what machine learning can do in the past, can do today, and what it could do in the future.",Neutral,Positive
+Human,"Since that time, there have been many commercial successes of machine learning.",Positive,Positive
+Human,"Companies like Amazon and Netflix use machine learning to suggest products that you might like to buy, movies that you might like to watch.",Positive,Neutral
+Human,"Sometimes, it's almost creepy.",Neutral,Negative
+Human,"Companies like LinkedIn and Facebook sometimes will tell you about who your friends might be and you have no idea how it did it, and this is because it's using the power of machine learning.",Positive,Neutral
+Human,"So we now know that computers can learn, and computers can learn to do things that we actually sometimes don't know how to do ourselves, or maybe can do them better than us.",Positive,Positive
+Human,One of the most amazing examples I've seen of machine learning happened on a project that I ran at Kaggle where a team run by a guy called Geoffrey Hinton from the University of Toronto won a competition for automatic drug discovery.,Positive,Positive
+Human,"Now, what was extraordinary here is not just that they beat all of the algorithms developed by Merck or the international academic community, but nobody on the team had any background in chemistry or biology or life sciences, and they did it in two weeks.",Neutral,Positive
+Human,They used an extraordinary algorithm called deep learning.,Neutral,Positive
+Human,So important was this that in fact the success was covered in The New York Times in a front page article a few weeks later.,Positive,Positive
+Human,"Deep learning is an algorithm inspired by how the human brain works, and as a result it's an algorithm which has no theoretical limitations on what it can do.",Positive,Neutral
+Human,So deep learning is this extraordinary thing.,Neutral,Positive
+Human,"In this obscure competition from Germany called the German Traffic Sign Recognition Benchmark, deep learning had learned to recognize traffic signs like this one.",Positive,Neutral
+Human,"Not only could it recognize the traffic signs better than any other algorithm, the leaderboard actually showed it was better than people, about twice as good as people.",Positive,Positive
+Human,"So by 2011, we had the first example of computers that can see better than people.",Positive,Positive
+Human,"Also in 2012, Geoffrey Hinton, who we saw earlier, won the very popular ImageNet competition, looking to try to figure out from one and a half million images what they're pictures of.",Positive,Positive
+Human,"For example, Google announced last year that they had mapped every single location in France in two hours, and the way they did it was that they fed street view images into a deep learning algorithm to recognize and read street numbers.",Neutral,Neutral
+Human,"Imagine how long it would have taken before: dozens of people, many years.",Neutral,Positive
+Human,This is also happening in China.,Neutral,Neutral
+Human,All I uploaded was an image.,Neutral,Neutral
+Human,So what does it mean now that computers can see?,Neutral,Negative
+Human,"Well, it's not just that computers can see.",Positive,Neutral
+Human,"Complex, nuanced sentences like this one are now understandable with deep learning algorithms.",Positive,Negative
+Human,"As you can see here, this Stanford-based system showing the red dot at the top has figured out that this sentence is expressing negative sentiment.",Negative,Positive
+Human,"Also, deep learning has been used to read Chinese, again at about native Chinese speaker level.",Neutral,Neutral
+Human,Perhaps not surprising now that I'm going to tell you they can write.,Negative,Negative
+Human,This algorithm before has never seen a man in a black shirt playing a guitar.,Positive,Negative
+Human,"In tests, humans prefer the computer-generated caption one out of four times.",Neutral,Neutral
+Human,So we put all this together and it leads to very exciting opportunities.,Positive,Positive
+Human,This is the opposite of what pathologists had been taught for decades.,Neutral,Neutral
+Human,"In each of those two cases, they were systems developed by a combination of medical experts and machine learning experts, but as of last year, we're now beyond that too.",Neutral,Neutral
+Human,This is an example of identifying cancerous areas of human tissue under a microscope.,Neutral,Neutral
+Human,"Similarly, here, this neuron segmentation.",Neutral,Neutral
+Human,"So myself, as somebody with no previous background in medicine, I seem to be entirely well qualified to start a new medical company, which I did.",Neutral,Positive
+Human,"I was kind of terrified of doing it, but the theory seemed to suggest that it ought to be possible to do very useful medicine using just these data analytic techniques.",Positive,Positive
+Human,"And thankfully, the feedback has been fantastic, not just from the media but from the medical community, who have been very supportive.",Positive,Positive
+Human,I want to give you an example.,Positive,Neutral
+Human,"It now takes us about 15 minutes to generate a new medical diagnostic test and I'll show you that in real time now, but I've compressed it down to three minutes by cutting some pieces out.",Negative,Negative
+Human,"So these images are entirely unlabeled, so I have to start from scratch.",Neutral,Neutral
+Human,So the nice thing is that the human and the computer can now work together.,Positive,Positive
+Human,"So here, the computer has successfully found areas, for example, angles.",Positive,Positive
+Human,"So as we go through this process, we're gradually telling the computer more and more about the kinds of structures we're looking for.",Neutral,Positive
+Human,The fronts and the backs of the cars are all mixed up.,Negative,Neutral
+Human,"So we do that for a while, we skip over a little bit, and then we train the machine learning algorithm based on these couple of hundred things, and we hope that it's gotten a lot better.",Positive,Positive
+Human,"We can then use this concept of similar images, and using similar images, you can now see, the computer at this point is able to entirely find just the fronts of cars.",Neutral,Positive
+Human,"So at this point, the human can tell the computer, okay, yes, you've done a good job of that.",Positive,Positive
+Human,"And giving it that hint -- ah, okay, it's been successful.",Positive,Positive
+Human,It's managed to find a way of thinking about these objects that's separated out these together.,Neutral,Neutral
+Human,"This is a case not where the human is being replaced by a computer, but where they're working together.",Neutral,Neutral
+Human,What we're doing here is we're replacing something that used to take a team of five or six people about seven years and replacing it with something that takes 15 minutes for one person acting alone.,Negative,Neutral
+Human,So this process takes about four or five iterations.,Neutral,Neutral
+Human,"The World Economic Forum says that there's between a 10x and a 20x shortage of physicians in the developing world, and it would take about 300 years to train enough people to fix that problem.",Negative,Positive
+Human,So imagine if we can help enhance their efficiency using these deep learning approaches?,Positive,Neutral
+Human,So I'm very excited about the opportunities.,Positive,Positive
+Human,I'm also concerned about the problems.,Negative,Neutral
+Human,The problem here is that every area in blue on this map is somewhere where services are over 80 percent of employment.,Negative,Neutral
+Human,What are services?,Neutral,Neutral
+Human,These are also the exact things that computers have just learned how to do.,Neutral,Positive
+Human,So 80 percent of the world's employment in the developed world is stuff that computers have just learned how to do.,Neutral,Positive
+Human,What does that mean?,Neutral,Negative
+Human,"For example, these four algorithms were all built by the same guy.",Neutral,Neutral
+Human,"So if you think, oh, it's all happened before, we've seen the results in the past of when new things come along and they get replaced by new jobs, what are these new jobs going to be?",Neutral,Neutral
+Human,"It's very hard for us to estimate this, because human performance grows at this gradual rate, but we now have a system, deep learning, that we know actually grows in capability exponentially.",Negative,Negative
+Human,"So currently, we see the things around us and we say, ""Oh, computers are still pretty dumb.""",Neutral,Neutral
+Human,"In the Industrial Revolution, we saw a step change in capability thanks to engines.",Positive,Positive
+Human,"The better computers get at intellectual activities, the more they can build better computers to be better at intellectual capabilities, so this is going to be a kind of change that the world has actually never experienced before, so your previous understanding of what's possible is different.",Positive,Positive
+Human,"In the last 25 years, as capital productivity has increased, labor productivity has been flat, in fact even a little bit down.",Positive,Negative
+Human,So what?,Neutral,Neutral
+Human,"""Embrace not being so busy,"" I wrote.",Positive,Positive
+Human,"""Take this time at home to get into a new happiness habit.""",Positive,Positive
+Human,That seems hilarious to me now.,Positive,Positive
+Human,"Even though I have coached people for a very long time in an effective, science-based method of habit formation, I struggled.",Positive,Positive
+Human,"Truth be told, for the first few months of the pandemic, I more or less refused to follow my own best advice.",Positive,Positive
+Human,"Getting into a good little habit is just so much less exciting to me than embracing a big, juicy, audacious goal.",Positive,Positive
+Human,"When the coronavirus hit, I optimistically embraced the idea that I could get back into running outside.",Positive,Neutral
+Human,But then I actually only stuck to my ambitious training schedule for a few weeks.,Positive,Neutral
+Human,It doesn't depend on our understanding of the benefits of our particular behavior or even on the strength of our willpower.,Positive,Positive
+Human,It depends on our willingness to be bad at our desired behavior.,Negative,Negative
+Human,Here's why we need to be willing to be bad: being good requires that our effort and our motivation be in proportion to each other.,Positive,Neutral
+Human,"Whether we like it or not, motivation comes and motivation goes.",Positive,Neutral
+Human,I needed to stop trying to be an actual athlete.,Negative,Neutral
+Human,"These days, usually I actually do run for 15 or 20 minutes, but on the days that I'm totally lacking in motivation or I just feel like I have no time, I still do that one minute.",Positive,Neutral
+Human,Maybe you relate.,Neutral,Neutral
+Human,Maybe you want to write a book or eat more leafy greens.,Positive,Positive
+Human,"You can do and be those things, starting right now.",Neutral,Positive
+Human,"You'll need to abandon your grand plans, at least temporarily.",Neutral,Positive
+Human,You'll need to consider doing something so minuscule that it would be better than not doing anything at all.,Positive,Positive
+Human,Don't worry -- you'll get to do more.,Positive,Positive
+Human,"But for now, what could you do that is ridiculously easy that you can do even when nothing is going as planned?",Positive,Positive
+Human,"Even though you ultimately might want to do more and be more, remember that we humans are often too tired and too stressed and too distracted to do the things that we really do intend to do and to be the people that we most intend to be.",Negative,Positive
+Human,"On those days, our wildly ambitious behaviors really are better than nothing.",Positive,Positive
+Human,"A one-minute walk gets us outside and moving around, which our bodies really need.",Neutral,Positive
+Human,See how it goes.,Neutral,Neutral
+Human,"Take only one step, but take that step every day.",Neutral,Neutral
+Human,"This is because we can do it even if we aren't motivated, even if we're tired, even if we have no time whatsoever.",Negative,Negative
+Human,"After only a few days of running for just one minute, I started feeling a real desire to keep on running, not because I felt like I should be exercising more, or because I felt like I needed to impress my neighbors or something, but because it felt more natural to keep running than it felt to stop.",Positive,Positive
+Human,So I must warn you: the moment in which you are no longer willing to do something unambitious is the moment in which you are risking everything.,Negative,Positive
+Human,It's the moment you end up checking your phone instead of whatever it is that you intended to do.,Neutral,Neutral
+Human,"The moment you think you ""should"" do more is the moment you introduce difficulty and force and negotiation with yourself.",Negative,Positive
+Human,It's the moment you eliminate the possibility that it will be easy and even enjoyable.,Positive,Positive
+Human,"So that's also the moment that will require a lot more motivation, and if the motivation isn't there, failure will be.",Positive,Positive
+Human,"Fortunately, the whole idea behind the better-than-nothing habit is that it doesn't depend on motivation, which we may or may not muster.",Negative,Positive
+Human,You do not have to be good at this.,Positive,Positive
+Human,"I'm happy to report that after months of struggle, I am now a runner.",Positive,Positive
+Human,You definitely could not call me an athlete; there are no half-marathons in my future.,Positive,Neutral
+Human,But I am consistent.,Neutral,Positive
+Human,"To paraphrase the Dalai Lama, the goal is not to be better than other people but rather to be better than our previous selves.",Positive,Positive
+Human,"And paradoxically, it's only in that tiny shift that our grand plans and great ambitions are truly born.",Positive,Positive
+Human,Thank you.,Positive,Neutral
